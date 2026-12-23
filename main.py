@@ -1056,16 +1056,19 @@ async def on_message(message):
 				return
 #PRIORITY ⭐
 		elif any(keyword in content for keyword in ["!ship", "vship"]):
-			char1 = random.choice(allAgeCharacters)
+			if "Venti" in content:
+				char1 = "Venti"
+			else:
+				char1 = random.choice(allAgeCharacters)
 			if char1 in adultCharacters:
 				char2 = random.choice(adultCharacters)
 				loopNum = 0
-				while (loopNum < 100) and ((char1 == char2) or (char1 in proh1 and char2 in proh1) or (char1 in proh2 and char2 in proh2) or (char1 in proh3 and char2 in proh3) or (char1 in proh4 and char2 in proh4) or (char1 in proh5 and char2 in proh5) or (char1 in proh6 and char2 in proh6) or (char1 in proh7 and char2 in proh7) or (char1 in proh8 and char2 in proh8) or (char1 in proh9 and char2 in proh9) or (char1 in proh10 and char2 in proh10) or (char1 in proh11 and char2 in proh11)):
+				while (loopNum < 10) and ((char1 == char2) or (char1 in proh1 and char2 in proh1) or (char1 in proh2 and char2 in proh2) or (char1 in proh3 and char2 in proh3) or (char1 in proh4 and char2 in proh4) or (char1 in proh5 and char2 in proh5) or (char1 in proh6 and char2 in proh6) or (char1 in proh7 and char2 in proh7) or (char1 in proh8 and char2 in proh8) or (char1 in proh9 and char2 in proh9) or (char1 in proh10 and char2 in proh10) or (char1 in proh11 and char2 in proh11)):
 					char2 = random.choice(adultCharacters)
 					loopNum += 1
-				if loopNum >= 100 and char1 == "Venti":
+				if loopNum >= 10 and char1 == "Venti":
 					char2 = f"{user}"
-				elif loopNum >= 100:
+				elif loopNum >= 10:
 					char2 = "Venti"
 			elif char1 in teenCharacters:
 				char2 = random.choice(teenCharacters)
@@ -1098,6 +1101,10 @@ async def on_message(message):
 			]
 			reply1 = random.choice(replies1)
 			reply2 = random.choice(replies2)
+			if char1 == "Venti":
+				char1 = "Me"
+			if char2 == "Venti":
+				char2 == "me"
 			await message.reply(f"{reply1}{reply2}\n{char1} and {char2}♪")
 		elif any(keyword in content for keyword in ["prompt", "idea"]):
 			randNum = random.randint(1, 3)
@@ -1412,7 +1419,7 @@ async def on_message(message):
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
-		elif any(keyword in content for keyword in ["rodent", "scurry", "rat", "pest", "vermin"]):
+		elif any(keyword in content for keyword in ["rodent", "scurry", "pest", "vermin"]):
 			await message.reply("Resident rodent... beats invasive vermin.")
 		elif any(keyword in content for keyword in ["spit", "attack", "fight", "shoot", "punch", "slap", "hit", "kick", "smack", "bite", "chew", "steal", "take", "grab", "slash", "bonk", "boom", "collision", "💥", "nom", "throws"]):
 			answers = [
