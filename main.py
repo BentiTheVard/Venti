@@ -18,7 +18,22 @@ client = discord.Client(intents=intents)
 async def on_message(message):
 	user = message.author.display_name
 	content = message.content.lower()
-	characters = ["Zibai", "Illuga", "Columbina", "Durin", "Jahoda", "Nefer", "Flins", "Aino", "Lauma", "Ineffa", "Dahlia", "Skirk", "Escoffier", "Ifa", "Iansan", "Varesa", "Mizuki", "Lan Yan", "Citlali", "Mavuika", "Chasca", "Ororon", "Xilonen", "Kinich", "Kachina", "Mualani", "Emilie", "Sigewinne", "Clorinde", "Sethos", "Arlecchino", "Chiori", "Gaming", "Xianyun", "Chevreuse", "Navia", "Charlotte", "Furina", "Wriothesley", "Neuvillette", "Freminet", "Lynette", "Lyney", "Kirara", "Baizhu", "Kaveh", "Mika", "Dehya", "Alhaitham", "Yaoyao", "Faruzan", "Scaramouche", "Layla", "Nahida", "Nilou", "Candace", "Cyno", "Dori", "Collei", "Tighnari", "Heizou", "Kuki", "Yelan", "Ayato", "Yae Miko", "Shenhe", "Yun Jin", "Itto", "Gorou", "Thoma", "Kokomi", "Kujou Sara", "Ei", "Sayu", "Yoimiya", "Ayaka", "Kazuha", "Eula", "Yanfei", "Rosaria", "Hu Tao", "Xiao", "Ganyu", "Albedo", "Xinyan", "Zhongli", "Diona", "Childe", "Klee", "Amber", "Barbara", "Beidou", "Bennett", "Chongyun", "Diluc", "Fischl", "Jean", "Kaeya", "Keqing", "Lisa", "Mona", "Ningguang", "Noelle", "Qiqi", "Razor", "Sucrose", "Xiangling", "Xingqiu", "Dvalin", "Dainsleif", "Katheryne", "Istaroth", "Ronova", "Naberius", "Asmoday", "Phanes", "Nameless Bard", "Vennessa"]
+	characters = ["Anastasya", "Danica", "Mitya", "Valeriy", "Vesna", "Vodyanitsa", "Alyosha", "Odette", "Sandrone", "Lohen", "Nicole", "Prune", "Linnea", "Varka", "Zibai", "Illuga", "Columbina", "Durin", "Jahoda", "Nefer", "Flins", "Aino", "Lauma", "Ineffa", "Dahlia", "Skirk", "Escoffier", "Ifa", "Iansan", "Varesa", "Mizuki", "Lan Yan", "Citlali", "Mavuika", "Chasca", "Ororon", "Xilonen", "Kinich", "Kachina", "Mualani", "Emilie", "Sigewinne", "Clorinde", "Sethos", "Arlecchino", "Chiori", "Gaming", "Xianyun", "Chevreuse", "Navia", "Charlotte", "Furina", "Wriothesley", "Neuvillette", "Freminet", "Lynette", "Lyney", "Kirara", "Baizhu", "Kaveh", "Mika", "Dehya", "Alhaitham", "Yaoyao", "Faruzan", "Scaramouche", "Layla", "Nahida", "Nilou", "Candace", "Cyno", "Dori", "Collei", "Tighnari", "Heizou", "Kuki", "Yelan", "Ayato", "Yae Miko", "Shenhe", "Yun Jin", "Itto", "Gorou", "Thoma", "Kokomi", "Kujou Sara", "Ei", "Sayu", "Yoimiya", "Ayaka", "Kazuha", "Eula", "Yanfei", "Rosaria", "Hu Tao", "Xiao", "Ganyu", "Albedo", "Xinyan", "Zhongli", "Diona", "Childe", "Klee", "Amber", "Barbara", "Beidou", "Bennett", "Chongyun", "Diluc", "Fischl", "Jean", "Kaeya", "Keqing", "Lisa", "Mona", "Ningguang", "Noelle", "Qiqi", "Razor", "Sucrose", "Xiangling", "Xingqiu", "Dvalin", "Dainsleif", "Katheryne", "Istaroth", "Ronova", "Naberius", "Asmoday", "Phanes", "Nameless Bard", "Vennessa"]
+	adultCharacters = ["Aether", "Lumine", "Jean", "Lisa", "Amber", "Sucrose", "Mona", "Kaeya", "Diluc", "Ningguang", "Beidou", "Keqing", "Venti", "Childe", "Zhongli", "Xinyan", "Albedo", "Ganyu", "Xiao", "Hu Tao", "Rosaria", "Yanfei", "Eula", "Kazuha", "Ayaka", "Yoimiya", "Ei", "Kujou Sara", "Kokomi", "Thoma", "Itto", "Gorou", "Shenhe", "Yun Jin", "Yae Miko", "Ayato", "Kuki Shinobu", "Heizou", "Tighnari", "Cyno", "Candace", "Nilou", "Layla", "Scaramouche", "Faruzan", "Alhaitham", "Dehya", "Baizhu", "Kaveh", "Kirara", "Lyney", "Lynette", "Neuvillette", "Wriothesley", "Furina", "Charlotte", "Navia", "Chevreuse", "Xianyun", "Chiori", "Arlecchino", "Clorinde", "Gaming", "Sethos", "Emilie", "Mualani", "Kinich", "Xilonen", "Chasca", "Ororon", "Mavuika", "Citlali", "Lan Yan", "Mizuki", "Varesa", "Escoffier", "Ifa", "Skirk", "Dahlia", "Ineffa", "Lauma", "Flins", "Nefer", "Jahoda", "Columbina", "Zibai", "Illuga", "Varka", "Linnea", "Nicole", "Lohen", "Sandrone", "Odette", "Alyosha", "Vesna", "Vodyanitsa", "Mitya", "Valeriy", "Anastasya", "Danica", "Madame Ping", "Qingping"]
+	teenCharacters = ["Noelle", "Barbara", "Fischl", "Razor", "Bennett", "Xiangling", "Chongyun", "Xingqiu", "Collei", "Mika", "Freminet"]
+	allAgeCharacters = ["Noelle", "Barbara", "Fischl", "Razor", "Bennett", "Xiangling", "Chongyun", "Xingqiu", "Collei", "Mika", "Freminet", "Aether", "Lumine", "Jean", "Lisa", "Amber", "Sucrose", "Mona", "Kaeya", "Diluc", "Ningguang", "Beidou", "Keqing", "Venti", "Childe", "Zhongli", "Xinyan", "Albedo", "Ganyu", "Xiao", "Hu Tao", "Rosaria", "Yanfei", "Eula", "Kazuha", "Ayaka", "Yoimiya", "Ei", "Kujou Sara", "Kokomi", "Thoma", "Itto", "Gorou", "Shenhe", "Yun Jin", "Yae Miko", "Ayato", "Kuki Shinobu", "Heizou", "Tighnari", "Cyno", "Candace", "Nilou", "Layla", "Scaramouche", "Faruzan", "Alhaitham", "Dehya", "Baizhu", "Kaveh", "Kirara", "Lyney", "Lynette", "Neuvillette", "Wriothesley", "Furina", "Charlotte", "Navia", "Chevreuse", "Xianyun", "Chiori", "Arlecchino", "Clorinde", "Gaming", "Sethos", "Emilie", "Mualani", "Kinich", "Xilonen", "Chasca", "Ororon", "Mavuika", "Citlali", "Lan Yan", "Mizuki", "Varesa", "Escoffier", "Ifa", "Skirk", "Dahlia", "Ineffa", "Lauma", "Flins", "Nefer", "Jahoda", "Columbina", "Zibai", "Illuga", "Varka", "Linnea", "Nicole", "Lohen", "Sandrone", "Odette", "Alyosha", "Vesna", "Vodyanitsa", "Mitya", "Valeriy", "Anastasya", "Danica", "Madame Ping", "Qingping"]
+#Prohibited ships
+	proh1 = ["Lumine", "Aether"]
+	proh2 = ["Kaeya", "Diluc"]
+	proh3 = ["Venti", "Zibai"]
+	proh4 = ["Zhongli", "Xiao"]
+	proh5 = ["Madame Ping", "Yanfei"]
+	proh6 = ["Ayaka", "Ayato"]
+	proh7 = ["Arlecchino", "Lyney", "Lynette"]
+	proh8 = ["Xianyun", "Ganyu", "Shenhe"]
+	proh9 = ["Citlali", "Ororon"]
+	proh10 = ["Skirk", "Childe"]
+	proh11 = ["Lauma", "Anastasya"]
 	if message.author == client.user:
 		return
 	elif message.guild is not None and (message.channel.name == "🪽barbatos-statue" or message.channel.name == "❤️chat-in-teyvat" or message.channel.name == "♫₊⁺venti-sightings" or message.channel.name == "❤️venti-ng" or message.channel.category_id == 1394139049622634536 or message.channel.category_id == 1394140669072773170):
@@ -596,7 +611,8 @@ async def on_message(message):
 					"I'd rather not, really.",
 					"Hm... <:VentiThink:1394235629671415948> No.",
 					"https://discord.com/channels/1394107293297152040/1394172531207831572? Me? How could you suggest such a thing...!",
-					"https://discord.com/channels/1394107293297152040/1394172531207831572? I'm just a harmless bard who spends my time at taverns!"
+					"https://discord.com/channels/1394107293297152040/1394172531207831572? I'm just a harmless bard who spends my time at taverns!",
+					"Hehe, I don't know about the rest of you... But, I would much prefer to be outdoors right now."
 				]
 				random_message = random.choice(answers)
 				await message.reply(random_message)
@@ -1039,6 +1055,50 @@ async def on_message(message):
 			else:
 				return
 #PRIORITY ⭐
+		elif any(keyword in content for keyword in ["!ship", "vship"]):
+			char1 = random.choice(allAgeCharacters)
+			if char1 in adultCharacters:
+				char2 = random.choice(adultCharacters)
+				loopNum = 0
+				while (loopNum < 100) and ((char1 == char2) or (char1 in proh1 and char2 in proh1) or (char1 in proh2 and char2 in proh2) or (char1 in proh3 and char2 in proh3) or (char1 in proh4 and char2 in proh4) or (char1 in proh5 and char2 in proh5) or (char1 in proh6 and char2 in proh6) or (char1 in proh7 and char2 in proh7) or (char1 in proh8 and char2 in proh8) or (char1 in proh9 and char2 in proh9) or (char1 in proh10 and char2 in proh10) or (char1 in proh11 and char2 in proh11)):
+					char2 = random.choice(adultCharacters)
+					loopNum += 1
+				if loopNum >= 100 and char1 == "Venti":
+					char2 = f"{user}"
+				elif loopNum >= 100:
+					char2 = "Venti"
+			elif char1 in teenCharacters:
+				char2 = random.choice(teenCharacters)
+				while char1 == char2:
+					char2 = random.choice(teenCharacters)
+			replies1 = [
+				"Sure, I'll play you another tune, but it'll cost you an apple~ ",
+				f"Come, sit with me. I've written a new poem. I call it 'Wind of {char1}'. ",
+				f"You've come at long last, {user}! While I was waiting for you, I nearly finished penning this poem. ",
+				"Here we go! ",
+				"Womp womp… ",
+				"Heroes supporting each other and setting out on a journey together... How exciting! ",
+				"It is people's shared will that brings them onto the same page. And surely, it is the wind of freedom that brought us together. ",
+				"I've got things covered here. ",
+				"Here's to the time spent drinking with friends, which is more unforgettable than the drinks are delectable. ",
+				"Now's the time to raise a glass in celebration of new friendships! ",
+				"How could I possibly turn down such a warm invitation? ",
+				"Hmm, maybe whacking this lever might do something… "
+			]
+			replies2 = [
+				"I've chosen... ",
+				"Let's see... here! ",
+				"What do we have here...? ",
+				"Now, then. I've chosen... ",
+				"This is my answer: ",
+				"Ready? ",
+				"Don't shoot the messenger! ",
+				"The answer is: ",
+				"This isn't set in stone. However: "
+			]
+			reply1 = random.choice(replies1)
+			reply2 = random.choice(replies2)
+			await message.reply(f"{reply1}{reply2}\n{char1} and {char2}♪")
 		elif any(keyword in content for keyword in ["prompt", "idea"]):
 			randNum = random.randint(1, 3)
 			if randNum == 3 or "character" in content:
@@ -1245,7 +1305,23 @@ async def on_message(message):
 				"Maybe participation in the brewing process was always meant to be a part of the Tete Isle experience? Why else would their stock of mead be so meager? It must be their intention for visitors to help replenish it!",
 				"Oho, Me & Dew, just Me & Dew... Such an aptly poetic name for what I'm sure is a veritable temple of inspiration!",
 				"My sincerest apologies. Drinking it all wasn't intentional, I assure you. The mead was just so irresistible, I felt like lowering my glass would have been an insult to your craft!",
-				"Hmm, maybe whacking this lever might do something…"
+				"Hmm, maybe whacking this lever might do something…",
+				"Haha, I appreciate the compliment!",
+				"Eh-he, in that case, you can count me in too!",
+				"Mavuika mentioned that you were planning to introduce us... Looks like I beat you to it, huh? I was glad to discover that she shares my love for fine wine and freedom. We got along great.",
+				"Though she may be the way she is now, she was once the warmest of us. Ah, you did it! You blew away the ice and snow! You have exceeded every poem I have ever known and wrote a story even I never dared to imagine. Sure enough, I have an eye for people, hahaha! Let's have a big feast tonight to celebrate! Let's bring Anastasya along too, 'cause I want something cold to drink.",
+				"A memory left over from the past. Perhaps the Pyro Archon heard our prayers.",
+				"Shh... Just feel it in your heart. A poem isn't so much a question with an answer... as a passing gust of wind. As long as you feel it, it'll always be with you.",
+				"Long, long ago, ’Time’ began to write the story of this world. To her, all living beings were equal, both in their value and insignificance. Like an ancient scroll, she engraved upon her memory all people, all events, all encounters, and all farewells.",
+				"Back then, as an Anemo spirit, I had a chance encounter with ’Time’ at the Thousand Winds Temple. Hearing my wishes, she entrusted me with fragments of her power and authority…",
+				"Uh-oh, bubbles are starting to rise! Make sure the little aphids steer clear of them!",
+				"Who'd have thought it'd be such a breeze? Those little aphids really pull their weight!",
+				"Oh, betting on what? How much I can drink? Who guessed the most?",
+				"Aha, trying a bit of reverse psychology, are we?",
+				"Hehe, I don't know about the rest of you... But, I would much prefer to be outdoors right now.",
+				"Why don't we take our food and drinks on the go and have ourselves a picnic on the mountain?",
+				"*Never has a ray of light lingered so enduring*\n*Falling from the heavens, soft as moonlight's mirth.*\n*Hanging on the hush of night a sleepless song alluring*\n*Blossom fills the gentle folds that cross the smiling earth.*",
+				"Lost wanderer, hear these words.\nBehold the sunlight, this blade of dawn, listen to the wind sing a familiar song, inhale a fragrance so sweet, so known…\n**Follow me, please. Follow me home.**"
 			]
 			random_message = random.choice(answers)
 			if randNum == 3 or "character" in content:
@@ -1258,7 +1334,8 @@ async def on_message(message):
 				"Hehe, making a difficult choice?",
 				"Ah, I see, you want my input!",
 				"A random number, you say?",
-				"Trying to make a decision using numbers, hm?"
+				"Trying to make a decision using numbers, hm?",
+				"Oh, on what? How much I can drink? Who guessed the most?"
 			]
 			answers2 = [
 				"Well, I'll use my archon intuition...",
@@ -1315,7 +1392,8 @@ async def on_message(message):
 				"Beauty is a waste... when the beholder has no taste.",
 				f"Oh, woe is me... {user} sees me as nothing more than a drunken wastrel… There are actually a great many things that we bards are required to do... It just happens that enjoying life is the most important one.",
 				"I wonder what Barbatos thinks about that... Perhaps you should pray to him and find out.",
-				f"Ah, you wound me, fair {user}! To think, you take me for such an ill-mannered person…"
+				f"Ah, you wound me, fair {user}! To think, you take me for such an ill-mannered person…",
+				"Aha, trying a bit of reverse psychology, are we?"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -1329,7 +1407,8 @@ async def on_message(message):
 				"Beauty is a waste... when the beholder has no taste.",
 				f"Oh, woe is me... {user} sees me as nothing more than a drunken wastrel… There are actually a great many things that we bards are required to do... It just happens that enjoying life is the most important one.",
 				"I wonder what Barbatos thinks about that... Perhaps you should pray to him and find out.",
-				f"Ah, you wound me, fair {user}! To think, you take me for such an ill-mannered person…"
+				f"Ah, you wound me, fair {user}! To think, you take me for such an ill-mannered person…",
+				"Aha, trying a bit of reverse psychology, are we?"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -1371,7 +1450,9 @@ async def on_message(message):
 				f"You have to find the thing that makes you happy. Haha, mostly because your happiness is very important to me.",
 				f"if you have a moment now, would you care to hear a new love poem I wrote this year? Ahem! Allow me to recite it for you.\n*This world has never seen such vibrant color*\n*it bestows upon everyone a brilliant hue*\n*A shade more ethereal than white*\n*yet more radiant still than gold*\n*it eases into your eyes*\n*and restores to light a solitary soul.*",
 				f"Your companionship is like a breeze that lingers in the air, warm and familiar.",
-				"Ahem! *You and the Mare Jivari*\n*So close and yet so far*\n*One at the edge of the world, the other in the center of my heart.*"
+				"Ahem! *You and the Mare Jivari*\n*So close and yet so far*\n*One at the edge of the world, the other in the center of my heart.*",
+				"Shh... Just feel it in your heart. A poem isn't so much a question with an answer... as a passing gust of wind. As long as you feel it, it'll always be with you.",
+				"*Never has a ray of light lingered so enduring*\n*Falling from the heavens, soft as moonlight's mirth.*\n*Hanging on the hush of night a sleepless song alluring*\n*Blossom fills the gentle folds that cross the smiling earth.*"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -1423,7 +1504,8 @@ async def on_message(message):
 				"Aww, really? You mean it?",
 				"You, on the other hand... you're the gentlest soul I've ever met.",
 				f"I could say the same about you, {user}!",
-				"Hehe, you flatter me..."
+				"Hehe, you flatter me...",
+				"Haha, I appreciate the compliment!"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -1496,7 +1578,8 @@ async def on_message(message):
 				"'Femboy' is an excellent prompt for a poem, if I do say so myself!",
 				"If I’m a femboy, does that mean Barbatos is the Femboy Archon?",
 				"Ding-ding-ding! Correct answer!",
-				"**I hereby declare that every son and daughter of the City of the Wind must be compelled to taste this finest of wines... Here's to femboys!**"
+				"**I hereby declare that every son and daughter of the City of the Wind must be compelled to taste this finest of wines... Here's to femboys!**",
+				"Haha, I appreciate the compliment!"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -1612,7 +1695,9 @@ async def on_message(message):
 			answers = [
 				"The Pyro Archon is a wayward, warmongering wretch, and the Geo Archon is a brutish blundering buffoon! How do I know? Because, this is written in the epic poems of days gone by!",
 				"This world sure is cruel, forcing generation upon generation of human heroes to become cannon fodder in the fight against the darkness. But, under Mavuika's leadership, they achieved a truly god-like feat... Hehe, starting with 'her,' I suppose the Natlanese have always been like that. Ah, right! I heard Mavuika likes to drink! Are you thinking what I'm thinking...?",
-				"Mavuika is someone who knows how to party hard... and drink even harder!"
+				"Mavuika is someone who knows how to party hard... and drink even harder!",
+				"Mavuika mentioned that you were planning to introduce us... Looks like I beat you to it, huh? I was glad to discover that she shares my love for fine wine and freedom. We got along great.",
+				"A memory left over from the past. Perhaps the Pyro Archon heard our prayers."
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -1651,7 +1736,8 @@ async def on_message(message):
 			answers = [
 				"She is one of The Seven, the Tsaritsa who reigns from the Zapolyarny Palace, and the one person that the Fatui Harbingers all answer to. The Seven don't always get along well, but still — I never thought that she would plot to steal another archon's Gnosis…",
 				"Five hundred years ago, I knew The Tsaritsa well. But I can't say the same is true now. You see, a certain catastrophe happened five hundred years ago, and after that, she cut off all ties with me.",
-				"The Tsaritsa... I haven't seen her in five hundred years. What is she thinking? What's her plan?"
+				"The Tsaritsa... I haven't seen her in five hundred years. What is she thinking? What's her plan?",
+				"Though she may be the way she is now, she was once the warmest of us. Ah, you did it! You blew away the ice and snow! You have exceeded every poem I have ever known and wrote a story even I never dared to imagine. Sure enough, I have an eye for people, hahaha! Let's have a big feast tonight to celebrate! Let's bring Anastasya along too, 'cause I want something cold to drink."
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -1677,7 +1763,8 @@ async def on_message(message):
 			answers = [
 				"Celestia... I'm not sure even I could fly that far. In any case, the water there tastes foul and the fruit is bland. You know what that means? No cider! Haha, in that case, I wouldn't go there even if I was invited.",
 				"A secret is like a well-aged brew. The aroma from the bottle is sweetest when revealed in the company of friends.",
-				"Alas, I am but a humble bard who sings for his Mora in the tavern. Why would I know anything about Celestia?"
+				"Alas, I am but a humble bard who sings for his Mora in the tavern. Why would I know anything about Celestia?",
+				"Back then, as an Anemo spirit, I had a chance encounter with ’Time’ at the Thousand Winds Temple. Hearing my wishes, she entrusted me with fragments of her power and authority…"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -1722,11 +1809,12 @@ async def on_message(message):
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
-		elif any(keyword in content for keyword in ["wind spirit", "wind sprite", "form"]):
+		elif any(keyword in content for keyword in ["wind spirit", "wind sprite", "form", "wisp", "wispti"]):
 			answers = [
 				"Ah, this takes me back. The first time I saw this view, I hadn't even taken on this form yet.",
 				"Back then, I was but a wisp among the thousand winds. I wasn't a god of anything — I didn't even have a human form... I was just a tiny elemental being who lived in the wind, a gentle breeze bringing subtle changes for the better, or tiny seeds of hope.",
-				"My current form is not so different from the situation with fake Stanley... I took the form of a friend…"
+				"My current form is not so different from the situation with fake Stanley... I took the form of a friend…",
+				"Back then, as an Anemo spirit, I had a chance encounter with ’Time’ at the Thousand Winds Temple. Hearing my wishes, she entrusted me with fragments of her power and authority…"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -1745,6 +1833,13 @@ async def on_message(message):
 				"Dvalin and I used to listen to the songs of the wind and sing Ode to the Dandelion together… That's why I remember him as someone gentle.",
 				"Up till the end, Dvalin remembered his duty as one of the Four Winds. As such, I don't intend to forcibly strip him of that duty and force my ideals of freedom onto him. I just hope that Dvalin will be able to choose for himself and understand what freedom is. Before I became an archon, I too was taught the meaning of freedom in this way by a friend.",
 				"Another one of Madame Mage's children here in Mondstadt, what fun! My new little friend looked like he wanted to play with a certain older, bigger friend of mine — so I arranged a little introduction, and voila! It turns out my big friend was the more excited of the two! Why, you should've seen him jumping for joy, patting his belly, and dancing in circles. Oh dear, did he hear what I just said? Quick, quick, let's take cover behind that tree!"
+			]
+			random_message = random.choice(answers)
+			await message.reply(random_message)
+		elif any(keyword in content for keyword in ["thousand wind", "temple"]):
+			answers = [
+				"Back then, I was but a wisp among the thousand winds. I wasn't a god of anything — I didn't even have a human form... I was just a tiny elemental being who lived in the wind, a gentle breeze bringing subtle changes for the better, or tiny seeds of hope.",
+				"Back then, as an Anemo spirit, I had a chance encounter with ’Time’ at the Thousand Winds Temple. Hearing my wishes, she entrusted me with fragments of her power and authority…"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -1864,7 +1959,9 @@ async def on_message(message):
 		elif any(keyword in content for keyword in ["bennet", "adventure team"]):
 			answers = [
 				"Hopefully the winds of fate guide Bennett's luck in a better direction.",
-				"How's Bennett been doing the past few days?"
+				"How's Bennett been doing the past few days?",
+				"*Never has a ray of light lingered so enduring*\n*Falling from the heavens, soft as moonlight's mirth.*\n*Hanging on the hush of night a sleepless song alluring*\n*Blossom fills the gentle folds that cross the smiling earth.*",
+				"Lost wanderer, hear these words.\nBehold the sunlight, this blade of dawn, listen to the wind sing a familiar song, inhale a fragrance so sweet, so known…\n**Follow me, please. Follow me home.**"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -2024,7 +2121,8 @@ async def on_message(message):
 		elif any(keyword in content for keyword in ["scar", "fear", "afraid", "lost", "what to do", "life"]):
 			answers = [
 				"Hmm… Many people may feel lost at times. After all, it's impossible for everything to happen according to your own wishes. At a time like this, ask yourself what the most important thing is!\nEven if life's all in a jumble, you can sort it out as long as there's a whisper of the wind.\n...Don't be afraid, I'm here.",
-				"However, winds change their course. Someday, they will blow towards a brighter future. :green_heart:"
+				"However, winds change their course. Someday, they will blow towards a brighter future. :green_heart:",
+				"Lost wanderer, hear these words.\nBehold the sunlight, this blade of dawn, listen to the wind sing a familiar song, inhale a fragrance so sweet, so known…\n**Follow me, please. Follow me home.**"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -2041,7 +2139,12 @@ async def on_message(message):
 			random_message = random.choice(answers)
 			await message.reply(random_message)
 		elif any(keyword in content for keyword in ["soul", "spirit", "ghost"]):
-			await message.reply("The people of Mondstadt believe that the wind can bring back the soul, and also preserve memories. Dandelion Seeds are like living gemstones, formed from the first wisps of wind in the year. People add them to the mix at the last second as a way of capturing the wind in the very moment that the barrel is sealed. The memory of that moment is then stored in the wine, for all time.")
+			answers = [
+				"The people of Mondstadt believe that the wind can bring back the soul, and also preserve memories. Dandelion Seeds are like living gemstones, formed from the first wisps of wind in the year. People add them to the mix at the last second as a way of capturing the wind in the very moment that the barrel is sealed. The memory of that moment is then stored in the wine, for all time.",
+				"Lost wanderer, hear these words.\nBehold the sunlight, this blade of dawn, listen to the wind sing a familiar song, inhale a fragrance so sweet, so known…\n**Follow me, please. Follow me home.**"
+			]
+			random_message = random.choice(answers)
+			await message.reply(random_message)
 		elif any(keyword in content for keyword in ["time loop", "loop", "yawn"]):
 			await message.reply(f"*Yawn* That was a refreshing sleep. Ah, {user}, we meet again! What? You don't remember me? Ahaha, well, allow me to join you on your quest once again. I must see to it that the bards of the world tell {user}'s tales!")
 		elif any(keyword in content for keyword in ["time", "istaroth", "mom", "mother", "mama", "watch", "clock", "hourglass"]):
@@ -2049,7 +2152,9 @@ async def on_message(message):
 				f"*Yawn* That was a refreshing sleep. Ah, {user}, we meet again! What? You don't remember me? Ahaha, well, allow me to join you on your quest once again. I must see to it that the bards of the world tell {user}'s tales!",
 				"I'm the best bard in the world. There's not a single song I do not know, no matter if it's from the past, present, or future.",
 				"The people of Mondstadt believe that the wind can bring back the soul, and also preserve memories. Dandelion Seeds are like living gemstones, formed from the first wisps of wind in the year. People add them to the mix at the last second as a way of capturing the wind in the very moment that the barrel is sealed. The memory of that moment is then stored in the wine, for all time.",
-				"Alas, I am but a humble bard who sings for his Mora in the tavern. Why would I know anything about Time?"
+				"Alas, I am but a humble bard who sings for his Mora in the tavern. Why would I know anything about Time?",
+				"Long, long ago, ’Time’ began to write the story of this world. To her, all living beings were equal, both in their value and insignificance. Like an ancient scroll, she engraved upon her memory all people, all events, all encounters, and all farewells.",
+				"Back then, as an Anemo spirit, I had a chance encounter with ’Time’ at the Thousand Winds Temple. Hearing my wishes, she entrusted me with fragments of her power and authority…"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -2057,7 +2162,10 @@ async def on_message(message):
 			answers = [
 				"The people of Mondstadt believe that the wind can bring back the soul, and also preserve memories. Dandelion Seeds are like living gemstones, formed from the first wisps of wind in the year. People add them to the mix at the last second as a way of capturing the wind in the very moment that the barrel is sealed. The memory of that moment is then stored in the wine, for all time.",
 				f"{user}, as you set off on your journey once again, you must remember that the journey itself has meaning. The birds of Teyvat, the songs and the cities, the Tsaritsa, her Fatui and the monsters... they are all part of your journey. The destination is not everything. So before you reach the end, keep your eyes open. Use the chance to take in the world around you…",
-				"I want to record all these beautiful memories, and turn them into ballads!"
+				"I want to record all these beautiful memories, and turn them into ballads!",
+				"Long, long ago, ’Time’ began to write the story of this world. To her, all living beings were equal, both in their value and insignificance. Like an ancient scroll, she engraved upon her memory all people, all events, all encounters, and all farewells.",
+				"Back then, as an Anemo spirit, I had a chance encounter with ’Time’ at the Thousand Winds Temple. Hearing my wishes, she entrusted me with fragments of her power and authority…",
+				"Lost wanderer, hear these words.\nBehold the sunlight, this blade of dawn, listen to the wind sing a familiar song, inhale a fragrance so sweet, so known…\n**Follow me, please. Follow me home.**"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -2077,7 +2185,9 @@ async def on_message(message):
 				"Alas, I am but a humble bard who sings for his Mora in the tavern. Why would I know anything?",
 				"It's a secret, and I expect anyone who's guessed the answer to keep it that way.",
 				"Judging from the look on your face, I'm guessing you have quite a few questions for me.",
-				"Questions, dear friends, are like bottles of fine wine — cracking them open is all about waiting for the right moment."
+				"Questions, dear friends, are like bottles of fine wine — cracking them open is all about waiting for the right moment.",
+				"Long, long ago, ’Time’ began to write the story of this world. To her, all living beings were equal, both in their value and insignificance. Like an ancient scroll, she engraved upon her memory all people, all events, all encounters, and all farewells.",
+				"Back then, as an Anemo spirit, I had a chance encounter with ’Time’ at the Thousand Winds Temple. Hearing my wishes, she entrusted me with fragments of her power and authority…"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -2098,7 +2208,9 @@ async def on_message(message):
 				"I've got things covered here.",
 				"It's been a while since I dealt with something this big. It's going to be pretty exhausting…",
 				f"Shoot, someone's coming… **Help me! Please! Someone help me!**\n…Oh, y'know. Just a wandering bard calling for help! Thank goodness {user} found me! Got me out of a tough spot, heh…<:VentiScared:1394163440490254427>",
-				f"You've got this, {user}! You'll get the hang of it soon, I'm sure of it."
+				f"You've got this, {user}! You'll get the hang of it soon, I'm sure of it.",
+				"Eh-he, in that case, you can count me in too!",
+				"Lost wanderer, hear these words.\nBehold the sunlight, this blade of dawn, listen to the wind sing a familiar song, inhale a fragrance so sweet, so known…\n**Follow me, please. Follow me home.**"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -2111,7 +2223,8 @@ async def on_message(message):
 				"...Oh dear.",
 				"Ehe.",
 				f"You know what? Forget about Barbatos, {user}. Treat me to a drink instead! You wouldn't refuse me, would you?",
-				"Ahem! *You and the Mare Jivari*\n*So close and yet so far*\n*One at the edge of the world, the other in the center of my heart.*"
+				"Ahem! *You and the Mare Jivari*\n*So close and yet so far*\n*One at the edge of the world, the other in the center of my heart.*",
+				"Haha, I appreciate the compliment!"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -2139,7 +2252,9 @@ async def on_message(message):
 				"Oho, Me & Dew, just Me & Dew... Such an aptly poetic name for what I'm sure is a veritable temple of inspiration!",
 				"Ahem! *You and the Mare Jivari*\n*So close and yet so far*\n*One at the edge of the world, the other in the center of my heart.*",
 				"Judging from the look on your face, I'm guessing you have quite a few questions for me.\n‘Why are you here? What brings you to Natlan? And why are you suddenly bringing up your poetry class?’",
-				"My sincerest apologies. Drinking it all wasn't intentional, I assure you. The mead was just so irresistible, I felt like lowering my glass would have been an insult to your craft!"
+				"My sincerest apologies. Drinking it all wasn't intentional, I assure you. The mead was just so irresistible, I felt like lowering my glass would have been an insult to your craft!",
+				"*Never has a ray of light lingered so enduring*\n*Falling from the heavens, soft as moonlight's mirth.*\n*Hanging on the hush of night a sleepless song alluring*\n*Blossom fills the gentle folds that cross the smiling earth.*",
+				"Lost wanderer, hear these words.\nBehold the sunlight, this blade of dawn, listen to the wind sing a familiar song, inhale a fragrance so sweet, so known…\n**Follow me, please. Follow me home.**"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -2154,7 +2269,10 @@ async def on_message(message):
 				"Bartender, a few more glasses of that refreshing Aphimead I was just enjoying, if you'd be so kind!",
 				"Maybe participation in the brewing process was always meant to be a part of the Tete Isle experience? Why else would their stock of mead be so meager? It must be their intention for visitors to help replenish it!",
 				"Oho, Me & Dew, just Me & Dew... Such an aptly poetic name for what I'm sure is a veritable temple of inspiration!",
-				"My sincerest apologies. Drinking it all wasn't intentional, I assure you. The mead was just so irresistible, I felt like lowering my glass would have been an insult to your craft!"
+				"My sincerest apologies. Drinking it all wasn't intentional, I assure you. The mead was just so irresistible, I felt like lowering my glass would have been an insult to your craft!",
+				"Uh-oh, bubbles are starting to rise! Make sure the little aphids steer clear of them!",
+				"Who'd have thought it'd be such a breeze? Those little aphids really pull their weight!",
+				"Why don't we take our food and drinks on the go and have ourselves a picnic on the mountain?"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -2196,7 +2314,8 @@ async def on_message(message):
 				"*gasp* Let's hold a feast! Call up your good friends and I'll contribute a bottle of the finest wine from my collection! As for the location… Let's just have it here! We can find a clear space and decorate it with benches, a porch, and beautiful fresh flowers!\nOh, yeah! Can I trouble you to prepare one of your specialty dishes? Anything's fine — I like to eat any dish you make!\nAlright, then let us officially start the preparations!  What a joyous day... It calls for a drink to celebrate.",
 				"I am fond of each and every one of Mondstadt's festivals, but if I'm honest, Weinlesefest has an extra-special place in my heart. You know, the Anemo Archon goes into a slumber after the west wind dies down, leaving the north wind to blow during the winter. Which means, this festival is the big feast before the winter slumber!",
 				"Now's the time to raise a glass in celebration of new friendships!",
-				"My sincerest apologies. Drinking it all wasn't intentional, I assure you. The wine was just so irresistible, I felt like lowering my glass would have been an insult to your craft!"
+				"My sincerest apologies. Drinking it all wasn't intentional, I assure you. The wine was just so irresistible, I felt like lowering my glass would have been an insult to your craft!",
+				"Why don't we take our food and drinks on the go and have ourselves a picnic on the mountain?"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -2221,7 +2340,8 @@ async def on_message(message):
 				"I've got things covered here.",
 				"There are always unavoidable trials in life. At least, that's what Barbatos would say.",
 				f"You've got this, {user}! You'll get the hang of it soon, I'm sure of it.",
-				"Haha, great job! Faster than the wind itself!"
+				"Haha, great job! Faster than the wind itself!",
+				"Eh-he, in that case, you can count me in too!"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -2243,7 +2363,9 @@ async def on_message(message):
 				"What are Windblumes? Something that the Anemo Archon Barbatos will not define. Flowers of blessings, flowers of respect, flowers of love. Every individual has their own Windblumes and every individual has the right to define them.",
 				"The same wind graces the seaside as that which wafts over pastures green. Wherever you see clouds, it was the wind that carried them there. Don't worry, my friend, the wind will always be with you.",
 				"if you have a moment now, would you care to hear a new love poem I wrote this year? Ahem! Allow me to recite it for you.\n*This world has never seen such vibrant color*\n*it bestows upon everyone a brilliant hue*\n*A shade more ethereal than white*\n*yet more radiant still than gold*\n*it eases into your eyes*\n*and restores to light a solitary soul.*",
-				"Ahem! *You and the Mare Jivari*\n*So close and yet so far*\n*One at the edge of the world, the other in the center of my heart.*"
+				"Ahem! *You and the Mare Jivari*\n*So close and yet so far*\n*One at the edge of the world, the other in the center of my heart.*",
+				"Shh... Just feel it in your heart. A poem isn't so much a question with an answer... as a passing gust of wind. As long as you feel it, it'll always be with you.",
+				"*Never has a ray of light lingered so enduring*\n*Falling from the heavens, soft as moonlight's mirth.*\n*Hanging on the hush of night a sleepless song alluring*\n*Blossom fills the gentle folds that cross the smiling earth.*"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -2267,7 +2389,8 @@ async def on_message(message):
 				f"No matter what comes, you have the wind on your side.",
 				"It's been a while, {user}! These must be some of your new friends — greetings!",
 				"Now's the time to raise a glass in celebration of new friendships!",
-				f"You've got this, {user}! You'll get the hang of it soon, I'm sure of it."
+				f"You've got this, {user}! You'll get the hang of it soon, I'm sure of it.",
+				"Shh... Just feel it in your heart. A poem isn't so much a question with an answer... as a passing gust of wind. As long as you feel it, it'll always be with you."
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -2330,11 +2453,12 @@ async def on_message(message):
 				"The people of Mondstadt believe that the wind can bring back the soul, and also preserve memories. Dandelion Seeds are like living gemstones, formed from the first wisps of wind in the year. People add them to the mix at the last second as a way of capturing the wind in the very moment that the barrel is sealed. The memory of that moment is then stored in the wine, for all time.",
 				"Legends tell of an emerald isle in the middle of the ocean. There, the Dodo-King and his people live a blissful existence. When a Dodoco is born, it dives into the water. Some learn to swim, others are carried away by the waves all the way to Mondstadt, where they befriend the children there.",
 				"The winds of Mondstadt will guide every lost ship back to safe harbor.",
-				"'Mondstadt' means 'Moon City', and 'Liyue' means 'Glazed Moon'. Hmm, I wonder what those names entail..."
+				"'Mondstadt' means 'Moon City', and 'Liyue' means 'Glazed Moon'. Hmm, I wonder what those names entail...",
+				"Back then, as an Anemo spirit, I had a chance encounter with ’Time’ at the Thousand Winds Temple. Hearing my wishes, she entrusted me with fragments of her power and authority…"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
-		elif any(keyword in content for keyword in ["moon", "moon city", "planet", "comet"]):
+		elif any(keyword in content for keyword in ["moon", "planet", "comet"]):
 			answers = [
 				f"Hmm... Though I've long since viewed this scenery a great many times, there is something different about seeing it again with you. Surely you're not still concealing some other wondrous abilities? Hmm, even if you were, it would simply further prove that my intuition is correct.",
 				f"Yahoo~ Look up, I'm here!\nIt's been a long time, my warrior, ready to tell me your new story?\nHaha, you want to know if it's for my verses? Oh, don't make that face. I just want to hear about your adventures, isn't that reason enough?\nI want to know more about what you saw on your travels or the lives of others. The most important thing for me is to hear you talk about your own experiences and what you think about them.\nCome on, come sit next to me. This bottle of aged cider will be enough for us to chat from first dawn of the morning light until the stars cover the sky.",
@@ -2361,7 +2485,9 @@ async def on_message(message):
 				"Freedom, if demanded of you by an archon, is really no freedom at all.",
 				"Now, spread your wings of freedom and go with my blessing.",
 				"However, winds change their course. Someday, they will blow towards a brighter future.",
-				"There are always unavoidable trials in life. At least, that's what Barbatos would say."
+				"There are always unavoidable trials in life. At least, that's what Barbatos would say.",
+				"Shh... Just feel it in your heart. A poem isn't so much a question with an answer... as a passing gust of wind. As long as you feel it, it'll always be with you.",
+				"Lost wanderer, hear these words.\nBehold the sunlight, this blade of dawn, listen to the wind sing a familiar song, inhale a fragrance so sweet, so known…\n**Follow me, please. Follow me home.**"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -2436,7 +2562,8 @@ async def on_message(message):
 				"Another one of Madame Mage's children here in Mondstadt, what fun! My new little friend looked like he wanted to play with a certain older, bigger friend of mine — so I arranged a little introduction, and voila! It turns out my big friend was the more excited of the two! Why, you should've seen him jumping for joy, patting his belly, and dancing in circles. Oh dear, did he hear what I just said? Quick, quick, let's take cover behind that tree!",
 				"The Kreideprinz, a perfect specimen of synthetic life... We should be grateful Albedo's true identity remains hidden. If it gets out that he's one of Rhinedottir's creations... there'd be no separating him from her past.",
 				"Varka… I still remember when he approached me about 'asking the lovely ladies of the Hexenzirkel for a small favor'... The chumminess caught me off guard. If I hadn't known any different, I'd have thought he was talking about his older sisters or something.",
-				"These lyre strings are made of astral iron, which contains Anemo energy. That makes them extremely durable, so I normally just roll them up in a ball to make them easier to carry. That's a trick of the trade from a traveling bard!"
+				"These lyre strings are made of astral iron, which contains Anemo energy. That makes them extremely durable, so I normally just roll them up in a ball to make them easier to carry. That's a trick of the trade from a traveling bard!",
+				"Long, long ago, ’Time’ began to write the story of this world. To her, all living beings were equal, both in their value and insignificance. Like an ancient scroll, she engraved upon her memory all people, all events, all encounters, and all farewells.\nBack then, as an Anemo spirit, I had a chance encounter with ’Time’ at the Thousand Winds Temple. Hearing my wishes, she entrusted me with fragments of her power and authority…"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -2460,7 +2587,9 @@ async def on_message(message):
 				"'When no love remains for the songs to tell, the world becomes naught but an empty shell… Cruel is said fate, cruel it may be, were it not for a hero who could set us all free.\nThrough shadows so cold, he sought wisdom untold, chasing a fragrance, the wind only knows. Thus wistfulness waned and faded into night, as he stepped from the darkness, and into the light.'",
 				"*Abandoned to whatever fortune the cruel waters bring, bereft of control directionless I swing. The swift currents surge, and onward I urge, through the snow and frost that Fall and Winter bring.*\n*Majestic waves cresting, surf roaring its tale, none but the ocean to hear as I sing. The stars in my eyes as I chart toward the horizon, that into one day, from the endless dome of night I shall spring.*",
 				"*On the breeze drifts a fragrance I've sorely missed; Sunsettia's kiss, so tender, so sweet.*\n*But ah — what's this? A fiery twist! A Flaming Flower's fury, a flare of searing heat…*",
-				"Ahem! *You and the Mare Jivari*\n*So close and yet so far*\n*One at the edge of the world, the other in the center of my heart.*"
+				"Ahem! *You and the Mare Jivari*\n*So close and yet so far*\n*One at the edge of the world, the other in the center of my heart.*",
+				"*Never has a ray of light lingered so enduring*\n*Falling from the heavens, soft as moonlight's mirth.*\n*Hanging on the hush of night a sleepless song alluring*\n*Blossom fills the gentle folds that cross the smiling earth.*",
+				"Lost wanderer, hear these words.\nBehold the sunlight, this blade of dawn, listen to the wind sing a familiar song, inhale a fragrance so sweet, so known…\n**Follow me, please. Follow me home.**"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -2495,7 +2624,9 @@ async def on_message(message):
 				"The point of traveling is to record any feelings stirred along the way. As long as you had an unforgettable experience, this journey has served its purpose.",
 				"The same wind graces the seaside as that which wafts over pastures green. Wherever you see clouds, it was the wind that carried them there. Don't worry, my friend, the wind will always be with you.",
 				"You have to find the thing that makes you happy. Haha, mostly because your happiness is very important to me.",
-				"Without a friend constantly by your side, a long journey would become dreadfully lonesome. But once you have someone there to brighten up the atmosphere, everything along the way will become lively and vibrant too."
+				"Without a friend constantly by your side, a long journey would become dreadfully lonesome. But once you have someone there to brighten up the atmosphere, everything along the way will become lively and vibrant too.",
+				"Shh... Just feel it in your heart. A poem isn't so much a question with an answer... as a passing gust of wind. As long as you feel it, it'll always be with you.",
+				"Lost wanderer, hear these words.\nBehold the sunlight, this blade of dawn, listen to the wind sing a familiar song, inhale a fragrance so sweet, so known…\n**Follow me, please. Follow me home.**"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -2547,7 +2678,10 @@ async def on_message(message):
 				"*On the breeze drifts a fragrance I've sorely missed; Sunsettia's kiss, so tender, so sweet.*\n*But ah — what's this? A fiery twist! A Flaming Flower's fury, a flare of searing heat…*",
 				"When I do turn old and gray, I hope I get the chance to hold another love poem crash course...",
 				"Ahem! *You and the Mare Jivari*\n*So close and yet so far*\n*One at the edge of the world, the other in the center of my heart.*",
-				"No matter how old I get, I don't think I'll ever forget the poems my students wrote that year. Such a charming little verse... Mm, a charming little verse indeed."
+				"No matter how old I get, I don't think I'll ever forget the poems my students wrote that year. Such a charming little verse... Mm, a charming little verse indeed.",
+				"Shh... Just feel it in your heart. A poem isn't so much a question with an answer... as a passing gust of wind. As long as you feel it, it'll always be with you.",
+				"*Never has a ray of light lingered so enduring*\n*Falling from the heavens, soft as moonlight's mirth.*\n*Hanging on the hush of night a sleepless song alluring*\n*Blossom fills the gentle folds that cross the smiling earth.*",
+				"Lost wanderer, hear these words.\nBehold the sunlight, this blade of dawn, listen to the wind sing a familiar song, inhale a fragrance so sweet, so known…\n**Follow me, please. Follow me home.**"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -2621,7 +2755,8 @@ async def on_message(message):
 				"Ah, so that's how that game works! Wanna see who can do it faster?",
 				f"You've got this, {user}! You'll get the hang of it soon, I'm sure of it.",
 				"Haha, great job! Faster than the wind itself!",
-				"Hmm, maybe whacking this lever might do something…"
+				"Hmm, maybe whacking this lever might do something…",
+				"Eh-he, in that case, you can count me in too!"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -2684,7 +2819,9 @@ async def on_message(message):
 				"*On the breeze drifts a fragrance I've sorely missed; Sunsettia's kiss, so tender, so sweet.*\n*But ah — what's this? A fiery twist! A Flaming Flower's fury, a flare of searing heat…*",
 				"When I do turn old and gray, I hope I get the chance to hold another love poem crash course...",
 				"Ahem! *You and the Mare Jivari*\n*So close and yet so far*\n*One at the edge of the world, the other in the center of my heart.*",
-				"No matter how old I get, I don't think I'll ever forget the poems my students wrote that year. Such a charming little verse... Mm, a charming little verse indeed."
+				"No matter how old I get, I don't think I'll ever forget the poems my students wrote that year. Such a charming little verse... Mm, a charming little verse indeed.",
+				"Shh... Just feel it in your heart. A poem isn't so much a question with an answer... as a passing gust of wind. As long as you feel it, it'll always be with you.",
+				"*Never has a ray of light lingered so enduring*\n*Falling from the heavens, soft as moonlight's mirth.*\n*Hanging on the hush of night a sleepless song alluring*\n*Blossom fills the gentle folds that cross the smiling earth.*"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -2728,7 +2865,8 @@ async def on_message(message):
 				f"There are always unavoidable trials in life. At least, that's what Barbatos would say.",
 				f"You've got this, {user}! You'll get the hang of it soon, I'm sure of it.",
 				"Haha, great job! Faster than the wind itself!",
-				"Hmm, maybe whacking this lever might do something…"
+				"Hmm, maybe whacking this lever might do something…",
+				"Lost wanderer, hear these words.\nBehold the sunlight, this blade of dawn, listen to the wind sing a familiar song, inhale a fragrance so sweet, so known…\n**Follow me, please. Follow me home.**"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -2783,7 +2921,8 @@ async def on_message(message):
 				"The wind amongst the branches is good, I love the way it smells…",
 				"The same wind graces the seaside as that which wafts over pastures green. Wherever you see clouds, it was the wind that carried them there. Don't worry, my friend, the wind will always be with you.",
 				"No matter what comes, you have the wind on your side.",
-				"Haha, great job! Faster than the wind itself!"
+				"Haha, great job! Faster than the wind itself!",
+				"Hehe, I don't know about the rest of you... But, I would much prefer to be outdoors right now."
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -2801,7 +2940,8 @@ async def on_message(message):
 				"<:LuckWispVenti:1444056414204067870>",
 				"<:LuckWispVenti:1444056414204067870><:LuckWispVenti:1444056414204067870>",
 				"<:LuckWispVenti:1444056414204067870><:LuckWispVenti:1444056414204067870><:LuckWispVenti:1444056414204067870>",
-				f"You've got this, {user}! I'm sure of it."
+				f"You've got this, {user}! I'm sure of it.",
+				"Shh... Just feel it in your heart. A poem isn't so much a question with an answer... as a passing gust of wind. As long as you feel it, it'll always be with you."
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -2830,7 +2970,8 @@ async def on_message(message):
 				"*On the breeze drifts a fragrance I've sorely missed; Sunsettia's kiss, so tender, so sweet.*\n*But ah — what's this? A fiery twist! A Flaming Flower's fury, a flare of searing heat…*",
 				"Now's the time to raise a glass in celebration of new friendships!",
 				"Bartender, a few more glasses of that refreshing drink I was just enjoying, if you'd be so kind!",
-				"My sincerest apologies. Drinking it all wasn't intentional, I assure you. The wine was just so irresistible, I felt like lowering my glass would have been an insult to your craft!"
+				"My sincerest apologies. Drinking it all wasn't intentional, I assure you. The wine was just so irresistible, I felt like lowering my glass would have been an insult to your craft!",
+				"Why don't we take our food and drinks on the go and have ourselves a picnic on the mountain?"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -2847,7 +2988,8 @@ async def on_message(message):
 			answers = [
 				"How was it? Not bad, right?",
 				"<a:VentiBow:1416928170917236846>",
-				"Thanks, friend. May the Anemo Archon protect you."
+				"Thanks, friend. May the Anemo Archon protect you.",
+				"Haha, I appreciate the compliment!"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -2861,7 +3003,8 @@ async def on_message(message):
 				f"Haha, {user}! You came just in time. Here, special apple juice made just for you. Try it~",
 				"Apples are truly wonderful. You can eat them, make cider with them... Why, there's no problem that can't be solved by throwing apples at it! Mm-mmm~",
 				"Bartender, a few more glasses of that refreshing cider I was just enjoying, if you'd be so kind!",
-				"My sincerest apologies. Drinking it all wasn't intentional, I assure you. The cider was just so irresistible, I felt like lowering my glass would have been an insult to your craft!"
+				"My sincerest apologies. Drinking it all wasn't intentional, I assure you. The cider was just so irresistible, I felt like lowering my glass would have been an insult to your craft!",
+				"Why don't we take our food and drinks on the go and have ourselves a picnic on the mountain?"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -2874,14 +3017,16 @@ async def on_message(message):
 				"Whoa! This orchard smells wonderful! The apples must be super big and juicy! And these bunches of grapes weighing down the dense vines... *sigh* They'll become delicious wine one day… Why don't we... sample some of these future wines? Hehe, it can't hurt to enjoy them a little. Come on, open wide~",
 				"Oh, is this apple for me? Haha, that won't do, come share this apple with me.\nSplit it open like this...and you will feel the breeze from the apple core.\nIn some fairy tales, it is written that there is a whole tiny world hidden inside an apple core, and this breeze is a gift from the tiny world.\nHere, this half is for you. Once you're done eating, let's take a stroll in the tiny little world.\nBut remember to keep it a secret and don't tell anyone else. That's because... you're the only one I want to bring there.",
 				"Apples are truly wonderful. You can eat them, make cider with them... Why, there's no problem that can't be solved by throwing apples at it! Mm-mmm~",
-				"The morning sun is pretty pleasant, isn't it? Ehe, you can barely keep your eyes open.\nHere, come sit with me and enjoy the scent of Cecilias! They'll perk you up.\nAh, I lost track of time just chatting with you... Wait just a moment, I'm almost done!\nYou haven't eaten apple pie in a long time, have you? Then I'll make us breakfast today~"
+				"The morning sun is pretty pleasant, isn't it? Ehe, you can barely keep your eyes open.\nHere, come sit with me and enjoy the scent of Cecilias! They'll perk you up.\nAh, I lost track of time just chatting with you... Wait just a moment, I'm almost done!\nYou haven't eaten apple pie in a long time, have you? Then I'll make us breakfast today~",
+				"Why don't we take our food and drinks on the go and have ourselves a picnic on the mountain?"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
 		elif "grape" in content:
 			answers = [
 				"Celestia... I'm not sure even I could fly that far. In any case, the water there tastes foul and the fruit is bland. You know what that means? No cider! Haha, in that case, I wouldn't go there even if I was invited.",
-				"Whoa! This orchard smells wonderful! The apples must be super big and juicy! And these bunches of grapes weighing down the dense vines... *sigh* They'll become delicious wine one day… Why don't we... sample some of these future wines? Hehe, it can't hurt to enjoy them a little. Come on, open wide~"
+				"Whoa! This orchard smells wonderful! The apples must be super big and juicy! And these bunches of grapes weighing down the dense vines... *sigh* They'll become delicious wine one day… Why don't we... sample some of these future wines? Hehe, it can't hurt to enjoy them a little. Come on, open wide~",
+				"Why don't we take our food and drinks on the go and have ourselves a picnic on the mountain?"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -2899,22 +3044,26 @@ async def on_message(message):
 				f"Hmm~ Whew, the weather today's just perfect for relaxing atop a tree.\nCompared to the terribly exciting life I've been leading lately, this kind of leisurely routine just suits me better.\nThanks to you, Mondstadt was able to pull through its time of crisis and return to a time of peace. That means I get to return to being an easy-going bard again!\nMayhaps I shall grace you with a song written in your honor, as an expression of my thanks? Hear ye, hear ye, my gratitude already rustles like a melody through the leaves!",
 				f"The wind amongst the branches is good, I love the way it smells…",
 				f"The same wind graces the seaside as that which wafts over pastures green. Wherever you see clouds, it was the wind that carried them there. Don't worry, my friend, the wind will always be with you.",
-				f"I'm happy to see you find the time amidst your busy adventures to return to Mondstadt and celebrate the winds of freedom with us."
+				f"I'm happy to see you find the time amidst your busy adventures to return to Mondstadt and celebrate the winds of freedom with us.",
+				"Shh... Just feel it in your heart. A poem isn't so much a question with an answer... as a passing gust of wind. As long as you feel it, it'll always be with you.",
+				"Hehe, I don't know about the rest of you... But, I would much prefer to be outdoors right now.",
+				"Why don't we take our food and drinks on the go and have ourselves a picnic on the mountain?"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
-		elif any(keyword in content for keyword in ["gay", "homo", "lesbian", "sexualit", "straight", "rainbow", "represent", "mlm", "wlw", "yaoi", "yuri", "love men", "love boy", "kiss boy", "date boy"]) and any(keyword in content for keyword in ["you are", "are you", "is venti", "are u", "u are", "venti is", "venti's", "ventis", "do u", "do you"]):
+		elif any(keyword in content for keyword in ["gay", "homo", "lesbian", "sexualit", "straight", "rainbow", "represent", "mlm", "wlw", "yaoi", "yuri", "love men", "love boy", "kiss boy", "date boy", "trans"]) and any(keyword in content for keyword in ["you are", "are you", "is venti", "are u", "u are", "venti is", "venti's", "ventis", "do u", "do you"]):
 			answers = [
 				"<:VentiRainbow:1394520285260288138>",
 				"<:VentiRainbow:1394520285260288138><:VentiRainbow:1394520285260288138>",
 				"<:VentiRainbow:1394520285260288138><:VentiRainbow:1394520285260288138><:VentiRainbow:1394520285260288138><:VentiRainbow:1394520285260288138><:VentiRainbow:1394520285260288138>",
 				"Ehe~",
 				"<a:Ventigif:1394739625544777769>",
-				"*And Barbatos floated down from the heavens, wings shining white against the clouds, and replied, 'Yes.'*"
+				"*And Barbatos floated down from the heavens, wings shining white against the clouds, and replied, 'Yes.'*",
+				"Eh-he, in that case, you can count me in too!"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
-		elif any(keyword in content for keyword in ["gay", "homo", "lesbian", "sexualit", "sexual", "lgbt", "straight", "rainbow", "represent", "mlm", "wlw", "yuri", "kiss a man", "kiss men", "kiss a boy", "kiss boys", "kiss a woman", "kiss women", "kiss a girl", "kiss girls"]):
+		elif any(keyword in content for keyword in ["gay", "homo", "lesbian", "sexualit", "sexual", "lgbt", "straight", "rainbow", "represent", "mlm", "wlw", "yuri", "kiss a man", "kiss men", "kiss a boy", "kiss boys", "kiss a woman", "kiss women", "kiss a girl", "kiss girls", "trans"]):
 			answers = [
 				"<:VentiRainbow:1394520285260288138>",
 				"<:VentiRainbow:1394520285260288138><:VentiRainbow:1394520285260288138>",
@@ -2922,7 +3071,8 @@ async def on_message(message):
 				"Ehe~",
 				"<a:Ventigif:1394739625544777769>",
 				"The gayness was within you all along... you just had to listen to the wind to hear it.",
-				"*And Barbatos floated down from the heavens, wings shining white against the clouds, and replied, 'Yes.'*"
+				"*And Barbatos floated down from the heavens, wings shining white against the clouds, and replied, 'Yes.'*",
+				"Eh-he, in that case, you can count me in too!"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -2942,7 +3092,9 @@ async def on_message(message):
 				"Caught you~!\nThe farther your journey takes you, the less time we have to spend together in Mondstadt.\nBut... I knew I'd run into you today.\nQuick, just sit down, right here! It's a rare chance, so allow me to croon you a dulcet tune, accompanied by the melody of the water's revelry.",
 				"I have decided to write a song about you! What are you giving me that look for? Can't afford it? Don't be preposterous, the price for you, my friend, is precisely zero Mora! Although... one thing you could do is tell me a few more of your stories!",
 				f"You've got this, {user}! You'll get the hang of it soon, I'm sure of it.",
-				"Haha, great job! Faster than the wind itself!"
+				"Haha, great job! Faster than the wind itself!",
+				"Eh-he, in that case, you can count me in too!",
+				"Hehe, I don't know about the rest of you... But, I would much prefer to be outdoors right now."
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -2976,7 +3128,8 @@ async def on_message(message):
 				"I can't believe it, but I don't think I can stomach this... Oh boy... What a predicament.",
 				"Whoa! This orchard smells wonderful! The apples must be super big and juicy! And these bunches of grapes weighing down the dense vines... *sigh* They'll become delicious wine one day… Why don't we... sample some of these future wines? Hehe, it can't hurt to enjoy them a little. Come on, open wide~",
 				"Oh, is this apple for me? Haha, that won't do, come share this apple with me.\nSplit it open like this...and you will feel the breeze from the apple core.\nIn some fairy tales, it is written that there is a whole tiny world hidden inside an apple core, and this breeze is a gift from the tiny world.\nHere, this half is for you. Once you're done eating, let's take a stroll in the tiny little world.\nBut remember to keep it a secret and don't tell anyone else. That's because... you're the only one I want to bring there.",
-				"The morning sun is pretty pleasant, isn't it? Ehe, you can barely keep your eyes open.\nHere, come sit with me and enjoy the scent of Cecilias! They'll perk you up.\nAh, I lost track of time just chatting with you... Wait just a moment, I'm almost done!\nYou haven't eaten apple pie in a long time, have you? Then I'll make us breakfast today~"
+				"The morning sun is pretty pleasant, isn't it? Ehe, you can barely keep your eyes open.\nHere, come sit with me and enjoy the scent of Cecilias! They'll perk you up.\nAh, I lost track of time just chatting with you... Wait just a moment, I'm almost done!\nYou haven't eaten apple pie in a long time, have you? Then I'll make us breakfast today~",
+				"Why don't we take our food and drinks on the go and have ourselves a picnic on the mountain?"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -2990,7 +3143,8 @@ async def on_message(message):
 				"You're the real-deal protagonist! Try things with confidence and turn your ideas into reality. And if you ever run into trouble, I'll lend a helping hand!",
 				"Give it a go! If you don't try, you'll never know.",
 				"How could I possibly turn down such a warm invitation?",
-				f"You've got this, {user}! You'll get the hang of it soon, I'm sure of it."
+				f"You've got this, {user}! You'll get the hang of it soon, I'm sure of it.",
+				"Eh-he, in that case, you can count me in too!"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -3058,7 +3212,8 @@ async def on_message(message):
 				"There's never a dull moment traveling with you! The only minor inconvenience is that pesky little pixie thing that follows you everywhere... she never stops eating, I can't begin to imagine how much you spend on food!",
 				"*clears throat* Have you heard The Ballad of the Treasure Chest?",
 				"Thank Barbatos! Wait a minute…",
-				"What a find! I wonder how many bottles this'll be worth…"
+				"What a find! I wonder how many bottles this'll be worth…",
+				"Eh-he, in that case, you can count me in too!"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -3443,7 +3598,23 @@ async def on_message(message):
 				"Oho, Me & Dew, just Me & Dew... Such an aptly poetic name for what I'm sure is a veritable temple of inspiration!",
 				"Judging from the look on your face, I'm guessing you have quite a few questions for me.\n‘Why are you here? What brings you to Natlan? And why are you suddenly bringing up your poetry class?’",
 				"My sincerest apologies. Drinking it all wasn't intentional, I assure you. The mead was just so irresistible, I felt like lowering my glass would have been an insult to your craft!",
-				"Hmm, maybe whacking this lever might do something…"
+				"Hmm, maybe whacking this lever might do something…",
+				"Haha, I appreciate the compliment!",
+				"Eh-he, in that case, you can count me in too!",
+				"Mavuika mentioned that you were planning to introduce us... Looks like I beat you to it, huh? I was glad to discover that she shares my love for fine wine and freedom. We got along great.",
+				"Though she may be the way she is now, she was once the warmest of us. Ah, you did it! You blew away the ice and snow! You have exceeded every poem I have ever known and wrote a story even I never dared to imagine. Sure enough, I have an eye for people, hahaha! Let's have a big feast tonight to celebrate! Let's bring Anastasya along too, 'cause I want something cold to drink.",
+				"A memory left over from the past. Perhaps the Pyro Archon heard our prayers.",
+				"Shh... Just feel it in your heart. A poem isn't so much a question with an answer... as a passing gust of wind. As long as you feel it, it'll always be with you.",
+				"Long, long ago, ’Time’ began to write the story of this world. To her, all living beings were equal, both in their value and insignificance. Like an ancient scroll, she engraved upon her memory all people, all events, all encounters, and all farewells.",
+				"Back then, as an Anemo spirit, I had a chance encounter with ’Time’ at the Thousand Winds Temple. Hearing my wishes, she entrusted me with fragments of her power and authority…",
+				"Uh-oh, bubbles are starting to rise! Make sure the little aphids steer clear of them!",
+				"Who'd have thought it'd be such a breeze? Those little aphids really pull their weight!",
+				"Oh, betting on what? How much I can drink? Who guessed the most?",
+				"Aha, trying a bit of reverse psychology, are we?",
+				"Hehe, I don't know about the rest of you... But, I would much prefer to be outdoors right now.",
+				"Why don't we take our food and drinks on the go and have ourselves a picnic on the mountain?",
+				"*Never has a ray of light lingered so enduring*\n*Falling from the heavens, soft as moonlight's mirth.*\n*Hanging on the hush of night a sleepless song alluring*\n*Blossom fills the gentle folds that cross the smiling earth.*",
+				"Lost wanderer, hear these words.\nBehold the sunlight, this blade of dawn, listen to the wind sing a familiar song, inhale a fragrance so sweet, so known…\n**Follow me, please. Follow me home.**"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
@@ -3529,7 +3700,22 @@ async def on_message(message):
 				f"You've got this, {user}! You'll get the hang of it soon, I'm sure of it.",
 				"Haha, great job! Faster than the wind itself!",
 				"Maybe participation in the brewing process was always meant to be a part of the Tete Isle experience? Why else would their stock of mead be so meager? It must be their intention for visitors to help replenish it!",
-				"Hmm, maybe whacking this lever might do something…"
+				"Hmm, maybe whacking this lever might do something…",
+				"Haha, I appreciate the compliment!",
+				"Eh-he, in that case, you can count me in too!",
+				"Mavuika mentioned that you were planning to introduce us... Looks like I beat you to it, huh? I was glad to discover that she shares my love for fine wine and freedom. We got along great.",
+				"Though she may be the way she is now, she was once the warmest of us. Ah, you did it! You blew away the ice and snow! You have exceeded every poem I have ever known and wrote a story even I never dared to imagine. Sure enough, I have an eye for people, hahaha! Let's have a big feast tonight to celebrate! Let's bring Anastasya along too, 'cause I want something cold to drink.",
+				"A memory left over from the past. Perhaps the Pyro Archon heard our prayers.",
+				"Shh... Just feel it in your heart. A poem isn't so much a question with an answer... as a passing gust of wind. As long as you feel it, it'll always be with you.",
+				"Long, long ago, ’Time’ began to write the story of this world. To her, all living beings were equal, both in their value and insignificance. Like an ancient scroll, she engraved upon her memory all people, all events, all encounters, and all farewells.",
+				"Back then, as an Anemo spirit, I had a chance encounter with ’Time’ at the Thousand Winds Temple. Hearing my wishes, she entrusted me with fragments of her power and authority…",
+				"Uh-oh, bubbles are starting to rise! Make sure the little aphids steer clear of them!",
+				"Who'd have thought it'd be such a breeze? Those little aphids really pull their weight!",
+				"Oh, betting on what? How much I can drink? Who guessed the most?",
+				"Hehe, I don't know about the rest of you... But, I would much prefer to be outdoors right now.",
+				"Why don't we take our food and drinks on the go and have ourselves a picnic on the mountain?",
+				"*Never has a ray of light lingered so enduring*\n*Falling from the heavens, soft as moonlight's mirth.*\n*Hanging on the hush of night a sleepless song alluring*\n*Blossom fills the gentle folds that cross the smiling earth.*",
+				"Lost wanderer, hear these words.\nBehold the sunlight, this blade of dawn, listen to the wind sing a familiar song, inhale a fragrance so sweet, so known…\n**Follow me, please. Follow me home.**"
 			]
 			random_message = random.choice(answers)
 			await message.reply(random_message)
