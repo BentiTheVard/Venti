@@ -1056,9 +1056,9 @@ async def on_message(message):
 				return
 #PRIORITY ⭐
 		elif any(keyword in content for keyword in ["!ship", "vship"]):
-			if "Venti" in content:
+			if "venti" in content:
 				char1 = "Venti"
-			else:
+			elif not "venti" in content:
 				char1 = random.choice(allAgeCharacters)
 			if char1 in adultCharacters:
 				char2 = random.choice(adultCharacters)
