@@ -1101,8 +1101,6 @@ async def on_message(message):
 			]
 			reply1 = random.choice(replies1)
 			reply2 = random.choice(replies2)
-			if char1 == "Venti":
-				char1 = "I"
 			if char2 == "Venti":
 				char2 == "I"
 			await message.reply(f"{reply1}{reply2}\n{char1} and {char2}♪")
