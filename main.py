@@ -641,7 +641,7 @@ async def on_message(message):
 					random_message = random.choice(answers)
 					await message.reply(random_message)
 		elif "v!help" in content:
-			await message.reply("v!sleep [user] (tells the mentioned user to sleep\nv!give [object] (gives Venti a gift)\nv!random (says a random voice line), \nv!ask Ask the wind, and the wind shall answer.")
+			await message.reply("v!sleep [user] (tells the mentioned user to sleep\nv!give [object] (gives Venti a gift)\nv!random (says a random voice line), \nv!ask Ask the wind, and the wind shall answer.\nv!jail [user]\nv!number I'll give two numbers from 1-10!\nv!sing I'll sing you a song~\nv!poem I'll recite a poem!\nv!story I'll tell you a story.\nv!prompt I'll give you a prompt! Optionally, add 'with a character' at the end.\nv!ship I'll play Cupid!")
 		elif any(keyword in content for keyword in ["!ask"]):
 			answers = [
 				"Ding-ding-ding! Correct answer!",
